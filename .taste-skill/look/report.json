@@ -1,0 +1,643 @@
+{
+ "format": "taste-look/1",
+ "kind": "site",
+ "views": [
+  {
+   "height": 900,
+   "width": 1440,
+   "reduced": false,
+   "scroll": 5275,
+   "firstBytes": 1979347,
+   "samples": 23,
+   "shape": {
+    "type": [
+     107,
+     500,
+     92,
+     -62
+    ],
+    "fill": [
+     246,
+     211,
+     207
+    ],
+    "bands": [
+     0,
+     838,
+     1224,
+     2234,
+     2990,
+     3797,
+     4489,
+     5515
+    ],
+    "heading": [
+     7,
+     18,
+     37,
+     34
+    ],
+    "media": [
+     61,
+     26,
+     23,
+     46
+    ],
+    "action": [
+     18,
+     66,
+     12,
+     5
+    ],
+    "rhythm": [
+     93,
+     43,
+     112,
+     84,
+     90,
+     77
+    ],
+    "tones": [
+     5,
+     5,
+     3,
+     3,
+     3,
+     2,
+     6,
+     7,
+     3,
+     12,
+     16,
+     4,
+     6,
+     3,
+     3,
+     15,
+     16,
+     7,
+     10,
+     10,
+     10,
+     11,
+     12,
+     10
+    ],
+    "accent": null
+   },
+   "controls": 12,
+   "findings": [
+    {
+     "level": "review",
+     "code": "headline",
+     "where": "#hero-title",
+     "what": "3 lines. Aim for two at most. Try more width, a new break or a smaller readable size. Keep the subject, verb and conditions. Fit the place, date or price beside the heading."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#hero-title",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#memories-title",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "headline",
+     "where": "#rituals-title",
+     "what": "3 lines. Aim for two at most. Try more width, a new break or a smaller readable size. Keep the subject, verb and conditions. Fit the place, date or price beside the heading."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#rituals-title",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "headline",
+     "where": "#wishes-title",
+     "what": "3 lines. Aim for two at most. Try more width, a new break or a smaller readable size. Keep the subject, verb and conditions. Fit the place, date or price beside the heading."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#wishes-title",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "headline",
+     "where": "#letter-title",
+     "what": "3 lines. Aim for two at most. Try more width, a new break or a smaller readable size. Keep the subject, verb and conditions. Fit the place, date or price beside the heading."
+    },
+    {
+     "level": "review",
+     "code": "scattered-copy",
+     "where": "#top > section:nth-of-type(1)",
+     "what": "13 small text groups spread across the opening. Use one paragraph by the title. Move labels to the next view."
+    }
+   ],
+   "counts": {
+    "headline": 4,
+    "serif": 7,
+    "scattered-copy": 1
+   },
+   "inspectMs": 1667,
+   "image": "desktop.jpg",
+   "frames": [
+    0,
+    440,
+    879,
+    1319,
+    1758,
+    2198,
+    2638,
+    3077,
+    3517,
+    3956,
+    4396,
+    4835,
+    5275
+   ],
+   "elapsedMs": 4319
+  },
+  {
+   "height": 844,
+   "width": 390,
+   "reduced": false,
+   "scroll": 5465,
+   "firstBytes": 1361132,
+   "samples": 22,
+   "shape": {
+    "type": [
+     66,
+     500,
+     92,
+     -62
+    ],
+    "fill": [
+     246,
+     211,
+     207
+    ],
+    "bands": [
+     0,
+     1211,
+     1500,
+     2404,
+     3294,
+     4287,
+     4885,
+     5709
+    ],
+    "heading": [
+     5,
+     14,
+     90,
+     22
+    ],
+    "media": [
+     28,
+     87,
+     64,
+     39
+    ],
+    "action": [
+     5,
+     50,
+     67,
+     6
+    ],
+    "rhythm": [
+     144,
+     34,
+     107,
+     105,
+     118,
+     71
+    ]
+   },
+   "controls": 12,
+   "findings": [
+    {
+     "level": "review",
+     "code": "headline",
+     "where": "#hero-title",
+     "what": "3 lines. Aim for two at most. Try more width, a new break or a smaller readable size. Keep the subject, verb and conditions. Fit the place, date or price beside the heading."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#hero-title",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "headline",
+     "where": "#memories-title",
+     "what": "3 lines. Aim for two at most. Try more width, a new break or a smaller readable size. Keep the subject, verb and conditions. Fit the place, date or price beside the heading."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#memories-title",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#rituals-title",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#wishes-title",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "headline",
+     "where": "#letter-title",
+     "what": "3 lines. Aim for two at most. Try more width, a new break or a smaller readable size. Keep the subject, verb and conditions. Fit the place, date or price beside the heading."
+    },
+    {
+     "level": "review",
+     "code": "triplet",
+     "where": "#rituals > div:nth-of-type(1) > div:nth-of-type(2)",
+     "what": "Three equal blocks. Could the work or a comparison explain this better?"
+    }
+   ],
+   "counts": {
+    "headline": 3,
+    "serif": 7,
+    "triplet": 1
+   },
+   "inspectMs": 1261,
+   "image": "phone.jpg",
+   "frames": [
+    0,
+    497,
+    994,
+    1490,
+    1987,
+    2484,
+    2981,
+    3478,
+    3975,
+    4471,
+    4968,
+    5465
+   ],
+   "elapsedMs": 3552
+  },
+  {
+   "height": 768,
+   "width": 1024,
+   "reduced": false,
+   "scroll": 5129,
+   "firstBytes": 1846748,
+   "samples": 23,
+   "shape": {
+    "type": [
+     76,
+     500,
+     92,
+     -62
+    ],
+    "fill": [
+     246,
+     211,
+     207
+    ],
+    "heading": [
+     4,
+     27,
+     41,
+     28
+    ],
+    "media": [
+     62,
+     31,
+     28,
+     53
+    ],
+    "action": [
+     19,
+     72,
+     17,
+     6
+    ],
+    "rhythm": [
+     109,
+     43,
+     125,
+     98,
+     99,
+     84
+    ]
+   },
+   "controls": 12,
+   "findings": [
+    {
+     "level": "review",
+     "code": "headline",
+     "where": "#hero-title",
+     "what": "3 lines. Aim for two at most. Try more width, a new break or a smaller readable size. Keep the subject, verb and conditions. Fit the place, date or price beside the heading."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#hero-title",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#memories-title",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "headline",
+     "where": "#rituals-title",
+     "what": "3 lines. Aim for two at most. Try more width, a new break or a smaller readable size. Keep the subject, verb and conditions. Fit the place, date or price beside the heading."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#rituals-title",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#wishes-title",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "headline",
+     "where": "#letter-title",
+     "what": "3 lines. Aim for two at most. Try more width, a new break or a smaller readable size. Keep the subject, verb and conditions. Fit the place, date or price beside the heading."
+    },
+    {
+     "level": "review",
+     "code": "scattered-copy",
+     "where": "#top > section:nth-of-type(1)",
+     "what": "13 small text groups spread across the opening. Use one paragraph by the title. Move labels to the next view."
+    },
+    {
+     "level": "review",
+     "code": "image-text",
+     "where": "#stamp-year",
+     "what": "Text may blend into the image. Check at full size. Move the text or adjust the crop."
+    }
+   ],
+   "counts": {
+    "headline": 3,
+    "serif": 7,
+    "scattered-copy": 1,
+    "image-text": 1
+   },
+   "inspectMs": 1259,
+   "image": "1024x768.jpg",
+   "elapsedMs": 1337
+  },
+  {
+   "height": 1024,
+   "width": 768,
+   "reduced": false,
+   "scroll": 5846,
+   "firstBytes": 1619907,
+   "samples": 22,
+   "shape": {
+    "type": [
+     66,
+     500,
+     92,
+     -62
+    ],
+    "fill": [
+     246,
+     211,
+     207
+    ],
+    "heading": [
+     5,
+     14,
+     89,
+     12
+    ],
+    "media": [
+     33,
+     65,
+     44,
+     40
+    ],
+    "action": [
+     25,
+     39,
+     22,
+     5
+    ],
+    "rhythm": [
+     122,
+     25,
+     92,
+     100,
+     112,
+     64
+    ]
+   },
+   "controls": 12,
+   "findings": [
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#hero-title",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#memories-title",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#rituals-title",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#wishes-title",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "eyebrow",
+     "where": "#top > section:nth-of-type(6) > div:nth-of-type(1) > p:nth-of-type(1)",
+     "what": "Remove the label over the heading. Move useful facts beside the decision."
+    },
+    {
+     "level": "review",
+     "code": "headline",
+     "where": "#letter-title",
+     "what": "3 lines. Aim for two at most. Try more width, a new break or a smaller readable size. Keep the subject, verb and conditions. Fit the place, date or price beside the heading."
+    },
+    {
+     "level": "review",
+     "code": "scattered-copy",
+     "where": "#top > section:nth-of-type(1)",
+     "what": "8 small text groups spread across the opening. Use one paragraph by the title. Move labels to the next view."
+    }
+   ],
+   "counts": {
+    "serif": 7,
+    "eyebrow": 1,
+    "headline": 1,
+    "scattered-copy": 1
+   },
+   "inspectMs": 1255,
+   "image": "768x1024.jpg",
+   "elapsedMs": 1330
+  },
+  {
+   "height": 720,
+   "width": 320,
+   "reduced": true,
+   "scroll": 5841,
+   "firstBytes": 1361132,
+   "samples": 39,
+   "shape": {
+    "type": [
+     57,
+     500,
+     92,
+     -62
+    ],
+    "fill": [
+     246,
+     211,
+     207
+    ],
+    "heading": [
+     6,
+     16,
+     87,
+     23
+    ],
+    "media": null,
+    "action": [
+     6,
+     59,
+     81,
+     7
+    ],
+    "rhythm": [
+     171,
+     44,
+     126,
+     131,
+     151,
+     91
+    ]
+   },
+   "controls": 12,
+   "findings": [
+    {
+     "level": "review",
+     "code": "headline",
+     "where": "#hero-title",
+     "what": "3 lines. Aim for two at most. Try more width, a new break or a smaller readable size. Keep the subject, verb and conditions. Fit the place, date or price beside the heading."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#hero-title",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "headline",
+     "where": "#memories-title",
+     "what": "3 lines. Aim for two at most. Try more width, a new break or a smaller readable size. Keep the subject, verb and conditions. Fit the place, date or price beside the heading."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#memories-title",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "headline",
+     "where": "#rituals-title",
+     "what": "3 lines. Aim for two at most. Try more width, a new break or a smaller readable size. Keep the subject, verb and conditions. Fit the place, date or price beside the heading."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#rituals-title",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "headline",
+     "where": "#wishes-title",
+     "what": "3 lines. Aim for two at most. Try more width, a new break or a smaller readable size. Keep the subject, verb and conditions. Fit the place, date or price beside the heading."
+    },
+    {
+     "level": "review",
+     "code": "serif",
+     "where": "#wishes-title",
+     "what": "Keep this serif only if the brand or brief calls for it."
+    },
+    {
+     "level": "review",
+     "code": "triplet",
+     "where": "#rituals > div:nth-of-type(1) > div:nth-of-type(2)",
+     "what": "Three equal blocks. Could the work or a comparison explain this better?"
+    }
+   ],
+   "counts": {
+    "headline": 7,
+    "serif": 7,
+    "triplet": 1
+   },
+   "inspectMs": 1223,
+   "image": "320x720.jpg",
+   "reflow": [
+    {
+     "standard": 16,
+     "root": 16,
+     "extra": 0
+    },
+    {
+     "standard": 20,
+     "root": 20,
+     "extra": 0
+    },
+    {
+     "standard": 32,
+     "root": 32,
+     "extra": 0
+    }
+   ],
+   "elapsedMs": 1439
+  }
+ ],
+ "readyMs": 1143,
+ "sampledMs": 13121,
+ "elapsedMs": 13566,
+ "page": "page.jpg",
+ "overview": "overview.jpg"
+}

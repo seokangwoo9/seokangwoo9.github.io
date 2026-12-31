@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#160b16" />
+    <title>给你 · 2027</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="#top" aria-label="返回首页">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M16 26.6S4.2 19.3 4.2 11.3C4.2 7.4 7.1 4.6 10.8 4.6c2.5 0 4.5 1.3 5.2 3.1.8-1.8 2.8-3.1 5.2-3.1 3.7 0 6.6 2.8 6.6 6.7 0 8-11.8 15.3-11.8 15.3Z" fill="currentColor"/><path d="M9.5 12.1c1.2-1.7 3.1-2.2 4.9-1.6" stroke="#f3d9d8" stroke-width="1.4" stroke-linecap="round"/></svg></span>
+          <span>给你<span class="brand-dot">。</span></span>
+        </a>
+        
+      </header>
+
+      <main id="top">
+        <section class="hero" aria-labelledby="hero-title">
+          <div class="hero-copy reveal">
+            <h1 id="hero-title">新的一年，<em>还是我们</em><br /><span class="year" id="hero-year">2027</span><span class="period">。</span></h1>
+            <p class="hero-lede" id="hero-lede">新的一年，愿我们把普通日子过成值得收藏的片段。<br />这一页，写给我最想一直并肩的人。</p>
+            <div class="hero-actions"><a class="button button-primary" href="#letter">读完这封信 <svg class="icon-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M6 3h7v7" /></svg></a><a class="button button-quiet" href="#memories"><svg class="icon-play" viewBox="0 0 16 16" aria-hidden="true"><path d="m5 3 7 5-7 5Z" /></svg> 重播我们的这一年</a></div>
+            <div class="hero-signoff"><span class="scribble">写给我最喜欢的人</span><span class="signoff-line"></span><span class="signoff-name" id="signoff-name">— 给你的名字</span></div>
+          </div>
+          <div class="hero-stage" aria-label="我们的回忆照片拼贴">
+            <div class="stage-glow"></div><div class="stage-orbit orbit-one"></div><div class="stage-orbit orbit-two"></div>
+            <div class="stage-stamp">章节<br /><strong id="stamp-year">2027</strong></div>
+            <figure class="photo-card photo-back photo-back-left"><img id="hero-photo-2" src="asset/optimized/memory-passport.jpg" alt="一起准备出发的证件" /><figcaption>旅程从这里开始</figcaption></figure>
+            <figure class="photo-card photo-back photo-back-right"><img id="hero-photo-3" src="asset/optimized/memory-selfie-bed.jpg" alt="被窝里的双人自拍" /><figcaption>醒来先扮个鬼脸</figcaption></figure>
+            <figure class="photo-card photo-main"><div class="photo-main-inner"><img id="hero-photo-1" src="asset/optimized/memory-heart-filter.jpg" alt="爱心滤镜里的我们" /></div><figcaption><span id="hero-photo-caption">把喜欢写在脸上</span><span class="caption-year">2026年12月24日</span></figcaption></figure>
+            <div class="stage-note"><span class="note-dot"></span><span>把这一刻留下</span></div><div class="scroll-prompt"><span>向下查看我们的回忆</span><span class="scroll-line"></span></div>
+          </div>
+        </section>
+
+        <section class="intro-band" aria-label="关于这一页的说明"><p class="band-copy" id="band-copy">如果时间是一条很长的路，我想把每一个新年都留在你身边。照片会换，故事会继续，但我喜欢你的这件事，年年有效。</p><span class="band-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 2 1.8 8.2L22 12l-8.2 1.8L12 22l-1.8-8.2L2 12l8.2-1.8L12 2Z" /></svg></span></section>
+
+        <section class="memories section-pad" id="memories" aria-labelledby="memories-title">
+          <div class="section-heading reveal"><h2 id="memories-title">这一年，<br /><em>留在几张照片里。</em></h2><p class="section-intro">把我们的照片、地点和一句只有我们懂的话，换进下面的每一张卡片。</p></div>
+          <div class="memory-scroller"><div class="memory-rail" id="memory-rail"></div></div>
+          <div class="rail-footer"><span>轻轻拖动 / 或使用箭头</span><div class="rail-controls"><button class="rail-button" id="rail-prev" aria-label="上一张回忆"><svg class="icon-chevron" viewBox="0 0 16 16" aria-hidden="true"><path d="m9.5 3.5-5 4.5 5 4.5" /></svg></button><button class="rail-button" id="rail-next" aria-label="下一张回忆"><svg class="icon-chevron" viewBox="0 0 16 16" aria-hidden="true"><path d="m6.5 3.5 5 4.5-5 4.5" /></svg></button></div></div>
+        </section>
+
+        <section class="wishes section-pad" id="wishes" aria-labelledby="wishes-title"><div class="wishes-layout"><div class="wishes-intro reveal"><h2 id="wishes-title">给新年<br /><em>留一点愿望。</em></h2><p>愿望不用很大。一起吃很多顿饭，去一趟海边，在某个周末醒来时，还能看见你。</p><div class="wish-counter"><strong id="wish-count">0</strong><span>共 04 个愿望<br />已经完成</span></div></div><div class="wish-stack" id="wish-stack"></div></div></section>
+
+        <section class="promise-panel" aria-labelledby="promise-title"><div class="promise-inner"><p class="promise-mark">给还没遇见的日子</p><h2 id="promise-title">我会一直<br /><em>为你留位置。</em></h2><p>不是把生活变得完美，而是在每一次不完美里，仍然愿意走向彼此。</p><a class="button button-dark" href="#letter">读读这句承诺 <svg class="icon-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M6 3h7v7" /></svg></a></div></section>
+
+        <section class="letter-section section-pad" id="letter" aria-labelledby="letter-title"><div class="letter-heading reveal"><h2 id="letter-title">一封信，<br /><em>在你需要时打开。</em></h2></div><div class="letter-wrap"><div class="letter-side-note">慢慢读<br />好吗</div><article class="letter-card" id="letter-card"><div class="letter-card-top"><span>2027年1月1日</span><span>只属于我们的收藏</span></div><div class="letter-seal" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M24 38S7 27.4 7 15.8C7 10.2 11.2 6 16.5 6c3.5 0 6.4 1.8 7.5 4.5C25.1 7.8 28 6 31.5 6 36.8 6 41 10.2 41 15.8 41 27.4 24 38 24 38Z" fill="currentColor"/><path d="M14.5 16.2c1.8-2.5 4.5-3.2 7-2.4" stroke="#f7e8e3" stroke-width="2" stroke-linecap="round"/></svg></div><div class="letter-body" id="letter-body"><p class="letter-greeting">亲爱的 <span id="letter-name">你</span>：</p><p id="letter-paragraph-1">我想把这一年的第一句话留给你。谢谢你出现在我的日常里，把很多平淡的时刻变得有意义。和你在一起之后，我开始期待下一顿饭、下一次散步、下一次见面。</p><p id="letter-paragraph-2">新的一年，我没有很复杂的愿望。只希望我们继续诚实地分享小事，认真地拥抱彼此，在遇到不顺利的时候也记得站在同一边。</p><p class="letter-strong" id="letter-strong">如果可以，我想把每一个“明年”都写成“我们”。</p><p class="letter-sign" id="letter-sign">爱你的<br /><span>你的名字</span></p></div><button class="letter-toggle" id="letter-toggle" type="button"><span>打开完整的信</span><svg class="toggle-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4" /></svg></button></article></div></section>
+
+        <section class="finale" aria-labelledby="finale-title"><div class="finale-stars" aria-hidden="true"><span><svg viewBox="0 0 24 24"><path d="m12 2 1.8 8.2L22 12l-8.2 1.8L12 22l-1.8-8.2L2 12l8.2-1.8L12 2Z" /></svg></span><span><svg viewBox="0 0 24 24"><path d="m12 2 1.8 8.2L22 12l-8.2 1.8L12 22l-1.8-8.2L2 12l8.2-1.8L12 2Z" /></svg></span><span><svg viewBox="0 0 24 24"><path d="m12 2 1.8 8.2L22 12l-8.2 1.8L12 22l-1.8-8.2L2 12l8.2-1.8L12 2Z" /></svg></span></div><h2 id="finale-title">还是我们。<br /><em>继续发光。</em></h2><p id="finale-copy">新年快乐，亲爱的。愿我们的故事，不急着抵达终点。</p><button class="button button-light" id="replay-button" type="button">从头开始 <svg class="icon-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M6 3h7v7" /></svg></button><div class="finale-heart" aria-hidden="true"><svg viewBox="0 0 100 100" fill="none"><path d="M50 84S12 60.4 12 34.6C12 22.2 21.4 13 33.2 13c8.1 0 14.5 4.1 16.8 10.4C52.3 17.1 58.7 13 66.8 13 78.6 13 88 22.2 88 34.6 88 60.4 50 84 50 84Z" fill="currentColor"/></svg></div><div class="finale-foot"><span>用一颗完整的心写下</span><span id="finale-signoff">— 给你</span></div></section>
+      </main>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
